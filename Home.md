@@ -1,1 +1,10 @@
-Welcome to the adAstra wiki!
+# Ad Astra Design Documents
+Welcome to the Ad Astra wiki!
+
+<a href="">Ad Astra Live</a>
+
+* <a href="https://github.com/_____/adastra/wiki/MVP-List">MVP List</a>
+* <a href="https://github.com/_____/adastra/wiki/Database-Schema">Database Schema</a>
+* <a href="https://github.com/_____/adastra/wiki/State-Shape">Sample State</a>
+* <a href="https://github.com/_____/adastra/wiki/Frontend-Routes-and-Components">Frontend Routes and Components</a>
+* <a href="https://github.com/_____/adastra/wiki/Backend-Routes">Backend Routes</a>
