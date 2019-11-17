@@ -1,18 +1,26 @@
-Ad Astra is ____________
+### 1. Hosting on Heroku
 
-### 1. Hosting on ____ (11/18/2019, 0.5 day)
-
-### 2. New account creation, login, and guest/demo login (11/18/2019, 1.5 days)
+### 2. New account creation, login, and guest/demo login
+* Guest Demo
 * Users can sign up, sign in, log out
-* Users can use a demo login to try the site
-* Users can't use certain features without logging in (favorite breweries)
+* Users can't use certain features without logging in 
+  * creating events
+  * making posts, comments, photo sharing
 
-### 3. 
+### 3. Location Search 
+  * Option to create event using location
 
-### 4. 
+### 4. Event Creation
+  * Tag event with specific constellations/stars/meteor showers
+  
+### 5. General Search - NASA API
+  * search for stars/constellations/meteor showers
+  
+### 6. Weather Conditions - Weather API
 
-### 5. 
+### 7. Map Routing - MAP API
 
-### 6. 
-
-### 7. Production README (11/22/2019, 0.5 day)
+### 8. User Forum
+  * Posts (photo sharing, comments)
+  
+### 9. Production README 
