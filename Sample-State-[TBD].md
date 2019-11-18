@@ -18,6 +18,12 @@
         email: "person3@email.com"
       }
     },
+     events:{
+       
+    },
+     posts:{
+       
+     }
   ui: {
     loading: true/false
   },
