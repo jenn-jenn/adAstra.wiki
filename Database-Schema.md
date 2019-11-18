@@ -1,9 +1,6 @@
-* users: do we want an email / username / both ?
-* other tables: 
-
 ## `users`
 | Column Name     | Data Type | Details                   |
-|:-----------------|:-----------:|:----------------------|
+|:------------------|:-----------:|:----------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
@@ -11,6 +8,32 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-* index on `username, unique: true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
+
+
+## `events`
+| Column_name      | Data type | Details               |
+|------------------|-----------|-----------------------|
+| `id`             | integer   | not null, primary key |
+| `title`          | string    | not null              |
+| `start_date`     | date      | not null              |
+| `end_date`       | date      | not null              |
+| `start_dateTime` | datetime  | not null              |
+| `end_dateTime`   | datetime  | not null              |
+| `description`    | string    | not null              |
+| `timeZone`       | string    | not null              |
+| `creator_id`     | integer   | not null              |
+| `created_at`     | datetime  | not null              |
+| `updated_at`     | datetime  | not null              |
+
+
+## `posts`
+| Column_name   | Data type | Details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `title`       | string    | not null              |
+| `body`        | string    | not null              |
+| `author_id`   | integer   | not null              |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+
+
