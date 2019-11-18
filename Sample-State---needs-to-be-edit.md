@@ -1,5 +1,3 @@
-* other entities: 
-
 ```javascript
 {
   entities:{
