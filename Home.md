@@ -1,7 +1,7 @@
 # Ad Astra Design Documents
 Welcome to the Ad Astra wiki!
 
-<a href="">Ad Astra Live</a>
+<a href="https://ad--astra.herokuapp.com/">Ad Astra Live</a>
 
 * <a href="https://github.com/jenn-jenn/adAstra/wiki/MVP-List">MVP List</a>
 * <a href="https://github.com/jenn-jenn/adAstra/wiki/Database-Schema">Database Schema</a>
