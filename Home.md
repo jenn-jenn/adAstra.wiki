@@ -8,3 +8,4 @@ Welcome to the Ad Astra wiki!
 * <a href="https://github.com/jenn-jenn/adAstra/wiki/Sample-State">Sample State</a>
 * <a href="https://github.com/jenn-jenn/adAstra/wiki/Frontend-Routes-&-Components">Frontend Routes and Components</a>
 * <a href="https://github.com/jenn-jenn/adAstra/wiki/Backend-Routes">Backend Routes</a>
+* [Technologies Used & Challenges](https://github.com/jenn-jenn/adAstra/wiki/Technologies-Used-and-Challenges)
