@@ -7,20 +7,15 @@
   * creating events
   * making posts, comments, photo sharing
 
-### 3. Location Search 
-  * Option to create event using location
+### 3. Event Creation
+  * Create Event based on date
 
-### 4. Event Creation
-  * Tag event with specific constellations/stars/meteor showers
-  
-### 5. General Search - NASA API
-  * search for stars/constellations/meteor showers
+### 4. User Forum
+  * Posts (photo sharing, comments on posts)
+
+### 5. Constellation Search 
+  * search for constellations
   
 ### 6. Weather Conditions - Weather API
 
-### 7. Map Routing - MAP API
-
-### 8. User Forum
-  * Posts (photo sharing, comments)
-  
-### 9. Production README 
+### 7. Production README 
