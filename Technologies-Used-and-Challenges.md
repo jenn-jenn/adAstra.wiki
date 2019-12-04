@@ -19,7 +19,6 @@ Below is a representation of our root directory illustrating the paths that were
 ## API Integration
 
 These are the following APIs we investigated and integrated throughout our backend and frontend.
-* NASA APIs
 * Weather APIs
 * Calendar APIs
 * Map APIs
