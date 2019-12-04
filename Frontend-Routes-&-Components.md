@@ -22,6 +22,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `PostShow`
 * `/events/new`
   * `EventForm`
+* `/events/:date`
+  * `DateShow`
+
 
 
 
