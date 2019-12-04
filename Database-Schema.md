@@ -36,4 +36,13 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
+## `comments`
+| column_name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `body`       | string    | not null              |
+| `postId`     | string    |                       |
+| `user_id`    | integer   | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
 
